@@ -1,0 +1,13 @@
+{
+  "name": "osm-bot",
+  "version": "1.0.0",
+  "description": "Discord to Firebase OSM Bot",
+  "main": "bot.js",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "firebase": "^10.9.0"
+  },
+  "scripts": {
+    "start": "node bot.js"
+  }
+}
